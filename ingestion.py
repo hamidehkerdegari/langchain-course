@@ -5,12 +5,11 @@ from langchain_unstructured import UnstructuredLoader
 from langchain_openai import OpenAIEmbeddings
 from langchain_pinecone import PineconeVectorStore
 from langchain_text_splitters import CharacterTextSplitter
-from langchain_community.document_loaders import TextLoader
 load_dotenv()
 
 if __name__ == "__main__":
     print("Ingesting...")
-    loader = UnstructuredLoader(file_path="/home/hamk/Langchain/langchain-course/mediumblog1.txt", chunking_strategy="basic", max_characters=1000000)
+    loader = UnstructuredLoader(file_path="/home/hamk/Langchain/langchain-course/iranwiki.txt", chunking_strategy="basic", max_characters=1000000)
     document = loader.load()
 
     print("splitting...")

@@ -102,7 +102,7 @@ if __name__ == "__main__":
     print("Retrieving...")
 
     # Query
-    query = "what is Pinecone in machine learning?"
+    query = "can you tell me about Safavid Empire?"
 
     # ========================================================================
     # Option 0: Raw invocation without RAG
